@@ -1,0 +1,15 @@
+/* 1.2.3 */
+.post-type-archive li.wc-block-product {
+    position: relative;
+  }
+
+  span.product_title.entry-title.promotional_product_title {
+    padding: 10px;
+    background-color: #764b3e;
+    color: #fff;
+}
+
+li.wp-block-post.product.type-product {
+  position: relative;
+}
+
